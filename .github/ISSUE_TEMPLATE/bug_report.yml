@@ -1,0 +1,50 @@
+name: 버그 신고 / Bug report
+description: icanMD가 기대와 다르게 동작할 때 / Something in icanMD does not work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        신고하기 전에 [자주 묻는 질문](https://www.icanmd.com/support/)과 이미 올라온 이슈를 확인해 주세요. 이슈는 누구나 볼 수 있으니 업무 문서나 개인정보는 올리지 마세요.
+
+        Before reporting, please check the [FAQ](https://www.icanmd.com/en/support/) and the existing issues. Issues are public, so do not post work documents or personal information.
+  - type: input
+    id: version
+    attributes:
+      label: icanMD 버전 / icanMD version
+      description: 도움말 메뉴의 icanMD 정보에 있습니다. / Shown in About icanMD in the Help menu.
+      placeholder: "0.53.2 (1.53.2.0)"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows 버전 / Windows version
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 다시 만드는 순서 / Steps to reproduce
+      description: 문제가 생기는 가장 짧은 순서를 적어 주세요. / The shortest steps that lead to the problem.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 기대한 결과와 실제 결과 / Expected and actual result
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: 예제 Markdown / Sample Markdown
+      description: 문제를 다시 만들 수 있는 가장 짧은 문서를 붙여 주세요. / The shortest document that reproduces the problem.
+      render: markdown
+    validations:
+      required: false

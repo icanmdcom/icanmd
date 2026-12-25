@@ -1,0 +1,30 @@
+name: 기능 제안 / Feature request
+description: 있었으면 하는 기능이나 고쳤으면 하는 동작 / A feature you would like, or behavior you would change
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이슈는 누구나 볼 수 있으니 업무 문서나 개인정보는 올리지 마세요.
+
+        Issues are public, so do not post work documents or personal information.
+  - type: textarea
+    id: goal
+    attributes:
+      label: 하려는 일 / What you are trying to do
+      description: 어떤 문서에서 무엇을 하려다 막혔는지 적어 주세요. / The kind of document and the task you were working on.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: 지금은 어떻게 하고 있나요 / How you do it today
+    validations:
+      required: false
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 제안 / Proposal
+      description: 어떻게 되면 좋을지 적어 주세요. / How you would like it to work.
+    validations:
+      required: true
